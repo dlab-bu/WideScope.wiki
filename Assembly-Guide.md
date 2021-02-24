@@ -21,6 +21,7 @@ Insert the two shortpass dichroic mirrors into the 45 degree slots. In the LED t
 
 Insert the excitation filter in the middle horizontal slot immediately above the dichroic in the LED tower, with the directional marker pointing up towards  the LED. Insert the emission filter in the horizontal slot immediately below the sensor platform, with the directional marker pointing down towards the dichroic.
 
+![](https://github.com/dlab-bu/WideScope/blob/main/zBuildGuideImages/f2_dichroics_filters.jpg)
 
 
 ### 4. Excitation LED collimation. 
