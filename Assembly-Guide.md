@@ -13,6 +13,7 @@ Bottom, housing with full set of optical component ready for assembly.
 
 Insert the 8 lenses into the housing, oriented as in the diagram. It will be easiest to add the left- and right-most elements first (elements #1 and #8, immediately adjacent to the excitation LED tower and sensor platform). Ensure that all lenses are precisely vertically oriented and co-aligned, and fasten each to the housing with a small drop of cyanoacrylate on the side of the lens.
 
+![](https://github.com/dlab-bu/WideScope/blob/main/zBuildGuideImages/f1_lenses.jpg)
 
 ### 3.  Dichroics and filters.
 
