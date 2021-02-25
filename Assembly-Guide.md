@@ -37,7 +37,7 @@ Insert the half-ball lens in the round opening at the top of the LED tower with 
 
 Solder two wires to the LED contacts, leaving ~35-40 mm for . Insert the LED at the top of the housing all 3 walls of the holder (a).  Fasten in place using a small amount of UV dental acrylic contacting the sides of the housing.  
 
-![](https://github.com/dlab-bu/WideScope/blob/main/zBuildGuideImages/f4_LED.jpg)
+![](https://github.com/dlab-bu/WideScope/blob/main/zBuildGuideImages/f4_LED_panels.jpg)
 
 ### 7. Sensor board and adapter.
 
