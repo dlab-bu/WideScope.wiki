@@ -33,25 +33,21 @@ Insert the half-ball lens in the round opening at the top of the LED tower with 
 ![](https://github.com/dlab-bu/WideScope/blob/main/zBuildGuideImages/f3_excitationPath.jpg)
 
 
-### 5. LED excitation source 
+### 5. LED excitation source and side panels
 
 Solder two wires to the LED contacts, leaving ~35-40 mm for . Insert the LED at the top of the housing all 3 walls of the holder (a).  Fasten in place using a small amount of UV dental acrylic contacting the sides of the housing.  
 
+Attach the front and rear side panels and fasten in place with a small drop of UV acrylic.  Seal the edges to light and dust using black nail polish.
+
 ![](https://github.com/dlab-bu/WideScope/blob/main/zBuildGuideImages/f4_LED_panels.jpg)
 
-### 7. Sensor board and adapter.
+### 6. Sensor board and adapter.
 
 Solder the pins on the base of the female Hirose connector to the matching pads on the breakout PCB. Secure further with UV cement. Solder the signal and ground connections of the sensor PCB to pins 5 and 7 of the breakout adapter, respectively, and attach the adapter on top of the sensor with UV cement.  Insert the sensor assembly  into the matching platform of the housing and fasten with a few drops of UV cement.
 
 ![](https://github.com/dlab-bu/WideScope/blob/main/zBuildGuideImages/f5_sensorPCB.jpg)
 
-### 6. Housing side panels.
-
-Attach the front and rear side panels and fasten in place with a small drop of UV acrylic.  Seal the edges to light and dust using black nail polish.
-
-![](https://github.com/dlab-bu/WideScope/blob/main/zBuildGuideImages/f6_panels.jpg)
-
-### 8. LED connections and heat sink.
+### 7. LED connections and heat sink.
 
 Solder the (+) and (-) LED leads to pins 1 and 3 on the Hirose breakout adapater PCB. Attach the heat sink on top of the LED with a generous amount of UV cement and seal with black nail polish. 
 
