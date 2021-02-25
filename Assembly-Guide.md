@@ -7,7 +7,6 @@ Print the mesoscope housing parts from the supplied 3D .STL files. Each scope wi
 
 ![](https://github.com/dlab-bu/WideScope/blob/main/zBuildGuideImages/f0_housing_components.jpg)
 
-Bottom, housing with full set of optical component ready for assembly.
 
 
 ### 2. Imaging optics. 
