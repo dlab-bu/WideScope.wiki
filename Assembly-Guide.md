@@ -5,6 +5,7 @@
 Print the mesoscope housing parts from the supplied 3D .STL files. Each scope will require one main housing, front and rear side panels (printed along with the main housing), and two lens covers (printed separately). Covers and panels will be attached after the optical components have been inserted.
 
 
+![](https://github.com/dlab-bu/WideScope/blob/main/zBuildGuideImages/f0_housing_components.jpg)
 
 Bottom, housing with full set of optical component ready for assembly.
 
