@@ -30,14 +30,14 @@ Insert the collimating lens in the topmost horizontal slot immediately above the
 
 Insert the half-ball lens in the round opening at the top of the LED tower with the convex side facing downward towards the other optics, and carefully fix in place using a small drop of cement.
 
-https://github.com/dlab-bu/WideScope/blob/main/zBuildGuideImages/f3_excitationPath.jpg
+![](https://github.com/dlab-bu/WideScope/blob/main/zBuildGuideImages/f3_excitationPath.jpg)
 
 
 ### 5. LED excitation source 
 
 Solder two wires to the LED contacts, leaving ~35-40 mm for . Insert the LED at the top of the housing all 3 walls of the holder (a).  Fasten in place using a small amount of UV dental acrylic contacting the sides of the housing.  
 
-https://github.com/dlab-bu/WideScope/blob/main/zBuildGuideImages/f4_LED_panels.jpg
+![](https://github.com/dlab-bu/WideScope/blob/main/zBuildGuideImages/f4_LED_panels.jpg)
 
 ### 6. Housing side panels.
 
