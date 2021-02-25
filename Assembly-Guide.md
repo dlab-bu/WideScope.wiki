@@ -49,8 +49,12 @@ Solder the pins on the base of the female Hirose connector to the matching pads 
 
 Attach the front and rear side panels and fasten in place with a small drop of UV acrylic.  Seal the edges to light and dust using black nail polish.
 
+![](https://github.com/dlab-bu/WideScope/blob/main/zBuildGuideImages/f6_panels.jpg)
+
 ### 8. LED connections and heat sink.
 
 Solder the (+) and (-) LED leads to pins 1 and 3 on the Hirose breakout adapater PCB. Attach the heat sink on top of the LED with a generous amount of UV cement and seal with black nail polish. 
+
+![](https://github.com/dlab-bu/WideScope/blob/main/zBuildGuideImages/f7_completed.jpg)
 
 Check alignment and performance of the finalized scope by plugging into a DAQ system and imaging a test sample.  
