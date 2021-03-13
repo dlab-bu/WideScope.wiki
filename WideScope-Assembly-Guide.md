@@ -2,7 +2,7 @@
 
 ### 1. Main housing. 
 
-Print the mesoscope housing parts from the supplied 3D .STL files. Each scope will require one main housing, front and rear side panels (printed along with the main housing), and two lens covers (printed separately). Covers and panels will be attached after the optical components have been inserted.
+Print the mesoscope housing parts from the supplied 3D .STL files. Each scope will require one main housing, front and rear side panels (printed along with the main housing), and two lens covers (printed separately). Covers and panels will be attached after the optical components have been inserted.  Some minor smoothing and/or filing may be needed to remove rough edges remaining from the print process.
 
 
 ![](https://github.com/dlab-bu/WideScope/blob/main/zBuildGuideImages/f0_housing_components.jpg)
@@ -15,6 +15,7 @@ Insert the 8 lenses into the housing, oriented as in the diagram. It will be eas
 
 ![](https://github.com/dlab-bu/WideScope/blob/main/zBuildGuideImages/f1_lenses.jpg)
 
+
 ### 3.  Dichroics and filters.
 
 Insert the two shortpass dichroic mirrors into the 45 degree slots. In the LED tower section (left), the coated surface should be oriented down towards the sample so that emitted light from the brain is reflected back towards the lenses.  In the  rear sensor section (right), the coated surface should be oriented up to reflect emitted fluorescence towards the sensor platform.
@@ -24,6 +25,7 @@ Insert the excitation filter in the middle horizontal slot immediately above the
 ![](https://github.com/dlab-bu/WideScope/blob/main/zBuildGuideImages/f2_dichroics_filters.jpg)
 
 Care should be taken at this step to avoid scratching the filter surfaces. Forceps with soft tips are recommended.  The filters will usually fit firmly in place without movement, but can be attached to the housing with a small drop of cyanoacrylate or UV cement if needed.   
+
 
 ### 4. Excitation LED collimation. 
 
