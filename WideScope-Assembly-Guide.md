@@ -23,6 +23,7 @@ Insert the excitation filter in the middle horizontal slot immediately above the
 
 ![](https://github.com/dlab-bu/WideScope/blob/main/zBuildGuideImages/f2_dichroics_filters.jpg)
 
+Care should be taken at this step to avoid scratching the filter surfaces. Forceps with soft tips are recommended.  The filters will usually fit firmly in place without movement, but can be attached to the housing with a small drop of cyanoacrylate or UV cement if needed.   
 
 ### 4. Excitation LED collimation. 
 
