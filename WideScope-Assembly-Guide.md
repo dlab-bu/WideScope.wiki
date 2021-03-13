@@ -47,6 +47,8 @@ Solder the pins on the base of the female Hirose connector to the matching pads 
 
 ![](https://github.com/dlab-bu/WideScope/blob/main/zBuildGuideImages/f5_sensorPCB.jpg)
 
+Note that you can use any connector/cable system you prefer.  We find the Hirose models used here provide a good balance of light weight, ease of insertion, stability during movement, and expandability for other readouts such as accelerometers, etc.
+
 ### 7. LED connections and heat sink.
 
 Solder the (+) and (-) LED leads to pins 1 and 3 on the Hirose breakout adapater PCB. Attach the heat sink on top of the LED with a generous amount of UV cement and seal with black nail polish. 
